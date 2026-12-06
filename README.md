@@ -18,7 +18,7 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** **2.9.1** cho Windows, **2.9.0** cho Mac (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
+**Bản hiện có:** **2.9.2** cho Windows (07/12/2026), **2.9.0** cho Mac (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
 số ít người dùng (bản Mac vừa ra lần đầu): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
 lên rất nhiều.
 
@@ -72,7 +72,8 @@ iCut tự báo khi có bản mới (*Cài đặt → Phiên bản & cập nhật
 - **Mac:** thoát iCut (⌘Q), mở file `.dmg` vừa tải, kéo iCut vào Applications, chọn **Thay thế**. Mở bản mới lần đầu có thể phải bấm
   **Vẫn mở** một lần nữa như bước 2 ở trên.
 
-Dự án, giọng đọc, nhạc nền, cài đặt và key giữ nguyên. Đang dùng bản Windows 2.8.x thì sau khi lên 2.9.1 kích hoạt một lần như mục
+Dự án, giọng đọc, nhạc nền, cài đặt và key giữ nguyên. Lên bản 2.9.2 từ bản cũ hơn: dự án đã làm nằm trong trang *Dự án đã làm*, bấm là mở lại (vài lựa chọn như giao diện sáng /
+tối về mặc định). Đang dùng bản Windows 2.8.x thì sau khi lên 2.9.2 kích hoạt một lần như mục
 [Kích hoạt](#kích-hoạt-một-lần-miễn-phí) ở trên.
 
 ## Bắt đầu
@@ -105,6 +106,9 @@ Dự án, giọng đọc, nhạc nền, cài đặt và key giữ nguyên. Đang
 
 ## Lưu ý ở bản dùng thử
 
+- **Cài iCut rồi không mở được iContent** (báo cổng 8765 đang bị chương trình khác dùng — lỗi của bản Windows 2.9.1 trở về
+  trước): vào menu Start bấm **Tắt iCut** là mở được iContent, không cần khởi động lại máy. Bản 2.9.2 đã sửa: iCut dùng cổng
+  riêng, cổng bận thì tự chọn cổng trống, đóng cửa sổ iCut là tự tắt hẳn.
 - **Bấm biểu tượng mà iCut đứng mãi ở màn chờ** *«Lần đầu mở có thể mất vài chục giây…»* (lỗi của bản Windows 2.8.1–2.9.0):
   bấm biểu tượng iCut thêm lần nữa là vào, cửa sổ chờ cũ tắt đi. Bản 2.9.1 đã sửa lỗi này — tải và cài đè lên là hết.
 - **Đăng lên kênh** cần git. Windows: cài thêm [Git for Windows](https://git-scm.com/download/win) (lần đầu bấm *Cài công cụ đăng
