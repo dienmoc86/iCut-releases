@@ -14,11 +14,11 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCut cho Windows**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Setup.exe) · iCut-Setup.exe · khoảng 230 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 200 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/download/v2.9.0/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 200 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** **2.9.0** cho Windows và Mac (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
+**Bản hiện có:** **2.9.1** cho Windows, **2.9.0** cho Mac (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
 số ít người dùng (bản Mac vừa ra lần đầu): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
 lên rất nhiều.
 
@@ -72,7 +72,7 @@ iCut tự báo khi có bản mới (*Cài đặt → Phiên bản & cập nhật
 - **Mac:** thoát iCut (⌘Q), mở file `.dmg` vừa tải, kéo iCut vào Applications, chọn **Thay thế**. Mở bản mới lần đầu có thể phải bấm
   **Vẫn mở** một lần nữa như bước 2 ở trên.
 
-Dự án, giọng đọc, nhạc nền, cài đặt và key giữ nguyên. Đang dùng bản Windows 2.8.x thì sau khi lên 2.9.0 kích hoạt một lần như mục
+Dự án, giọng đọc, nhạc nền, cài đặt và key giữ nguyên. Đang dùng bản Windows 2.8.x thì sau khi lên 2.9.1 kích hoạt một lần như mục
 [Kích hoạt](#kích-hoạt-một-lần-miễn-phí) ở trên.
 
 ## Bắt đầu
@@ -105,6 +105,8 @@ Dự án, giọng đọc, nhạc nền, cài đặt và key giữ nguyên. Đang
 
 ## Lưu ý ở bản dùng thử
 
+- **Bấm biểu tượng mà iCut đứng mãi ở màn chờ** *«Lần đầu mở có thể mất vài chục giây…»* (lỗi của bản Windows 2.8.1–2.9.0):
+  bấm biểu tượng iCut thêm lần nữa là vào, cửa sổ chờ cũ tắt đi. Bản 2.9.1 đã sửa lỗi này — tải và cài đè lên là hết.
 - **Đăng lên kênh** cần git. Windows: cài thêm [Git for Windows](https://git-scm.com/download/win) (lần đầu bấm *Cài công cụ đăng
   video*, iCut sẽ nhắc nếu thiếu). Mac: nếu macOS hỏi cài *công cụ dòng lệnh dành cho nhà phát triển* thì bấm **Cài đặt**, cài xong
   bấm lại *Cài công cụ đăng video*.
