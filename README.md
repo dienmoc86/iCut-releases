@@ -1,6 +1,7 @@
 # iCut
 
-Phần mềm **chỉnh sửa video như CapCut, có AI** cho **Windows**. Miễn phí, làm cho người Việt.
+Phần mềm **chỉnh sửa video như CapCut, có AI** cho **Windows**. Miễn phí, làm cho người Việt — kích hoạt một lần bằng key miễn phí
+qua Telegram.
 
 Chọn video quay sẵn, iCut nghe lời nói ngay trên máy, gắn phụ đề tiếng Việt, cắt chỗ hỏng, chỗ ngập ngừng, chèn nhạc nền tự nhỏ khi
 có giọng nói — rồi bạn chỉnh tiếp bằng tay như CapCut: kéo thả trên dòng thời gian, chuyển cảnh, bộ lọc, chữ, sticker, mặt nạ,
@@ -17,7 +18,7 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** Windows **2.8.2** (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay số
+**Bản hiện có:** Windows **2.9.0** (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay số
 ít người dùng: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt lên rất nhiều.
 
 **Máy cần có:** Windows 10/11 64-bit; trình duyệt [Google Chrome](https://www.google.com/chrome/) hoặc Edge (Windows có sẵn) — iCut
@@ -29,10 +30,18 @@ mở trong một cửa sổ riêng của trình duyệt này; RAM 8 GB trở lê
    cần quyền quản trị. Không cần cài thêm Python, Node, git hay ffmpeg.
 2. Nếu Windows hiện bảng xanh *"Windows đã bảo vệ máy tính của bạn"*: bấm **Thông tin bổ sung** → **Vẫn chạy**.
 3. Mở **iCut** ở màn hình nền hoặc menu Start. Cửa sổ iCut mở toàn màn hình, vài giây là vào được.
-4. **Tắt hẳn:** menu Start → **Tắt iCut**.
+4. **Kích hoạt (một lần, miễn phí):** lần đầu mở, iCut hiện màn **Kích hoạt iCut** với *mã máy*.
+   - Bấm **Mở bot @Kichhoatkey_bot**: Telegram mở bot [@Kichhoatkey_bot](https://t.me/Kichhoatkey_bot) với mã máy điền sẵn.
+   - Bấm **📨 Yêu cầu kích hoạt**, trả lời câu hỏi của bot: thành viên nhóm *Hội cận nghèo xây kênh* gõ tên của mình trong nhóm; chưa
+     vào nhóm thì bình luận ở bài Facebook bot đưa rồi gửi ảnh chụp bình luận.
+   - Bot gửi key (thường vài giây). Chép key, dán vào ô **Dán key kích hoạt** → **Kích hoạt**. Xong — từ đó dùng được cả khi không có mạng.
+   - Key dùng 1 năm, mỗi tài khoản Telegram kích hoạt được 2 máy. Cài lại hay cập nhật iCut trên cùng máy không cần key mới. Xem hạn,
+     gia hạn: *Cài đặt → Kích hoạt iCut*. Máy không có Telegram: bấm **Chép** mã máy rồi nhắn tác giả (cuối trang).
+5. **Tắt hẳn:** menu Start → **Tắt iCut**.
 
 **Cập nhật:** iCut tự báo khi có bản mới (*Cài đặt → Phiên bản & cập nhật*, hoặc nút *Có bản mới* trên thanh trên cùng). Bấm **Tải bộ
-cài mới**, mở file vừa tải rồi cài đè lên bản cũ — dự án, giọng đọc, nhạc nền và cài đặt giữ nguyên.
+cài mới**, mở file vừa tải rồi cài đè lên bản cũ — dự án, giọng đọc, nhạc nền và cài đặt giữ nguyên. Đang dùng bản 2.8.x thì sau khi
+lên 2.9.0 kích hoạt một lần như bước 4 ở trên.
 
 ## Bắt đầu
 
@@ -76,8 +85,8 @@ cài mới**, mở file vừa tải rồi cài đè lên bản cũ — dự án,
 **Mr. Điện** — góp ý, báo lỗi, muốn thêm tính năng: nhắn qua [Facebook](https://www.facebook.com/dienmoc86) ·
 Kênh [YouTube](https://www.youtube.com/@aiconnhangheo)
 
-iCut miễn phí. Thấy hữu ích thì bấm **Mời cà phê** ở thanh bên trái trong app để ủng hộ tác giả. Ai thu tiền bạn để cài iCut thì đó
-không phải là tác giả.
+iCut miễn phí. Thấy hữu ích thì bấm **Mời cà phê** ở thanh bên trái trong app để ủng hộ tác giả. Ai thu tiền bạn để cài hay kích hoạt
+iCut thì đó không phải là tác giả.
 
 ---
 
