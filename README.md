@@ -17,7 +17,7 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** Windows **2.8.1** (04/12/2026) — **bản dùng thử đầu tiên**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay số
+**Bản hiện có:** Windows **2.8.2** (06/12/2026) — **bản dùng thử**. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay số
 ít người dùng: gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt lên rất nhiều.
 
 **Máy cần có:** Windows 10/11 64-bit; trình duyệt [Google Chrome](https://www.google.com/chrome/) hoặc Edge (Windows có sẵn) — iCut
