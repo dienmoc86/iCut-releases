@@ -13,12 +13,12 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCut cho Windows**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Setup.exe) · iCut-Setup.exe · khoảng 230 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 200 MB |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCut cho Windows**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Setup.exe) · iCut-Setup.exe · khoảng 250 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/download/v2.9.2/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 200 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** **2.9.2** cho Windows và Mac (07/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
+**Bản hiện có:** **3.0.0** cho Windows (11/12/2026), **2.9.2** cho Mac (07/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
 số ít người dùng (bản Mac vừa ra lần đầu): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
 lên rất nhiều.
 
@@ -28,7 +28,7 @@ lên rất nhiều.
 - **Mac:** máy Mac chip Apple (M1, M2, M3, M4… — bấm quả táo ở góc trên bên trái → *Giới thiệu về máy Mac
   này*, xem dòng *Chip*), macOS 14 Sonoma trở lên;
   trình duyệt [Google Chrome](https://www.google.com/chrome/) (hoặc Microsoft Edge, Brave, Cốc Cốc). Mac chip Intel chưa có bản cài.
-- iCut mở trong một cửa sổ riêng của trình duyệt này. RAM 8 GB trở lên (16 GB dựng video dài mượt hơn); ổ đĩa còn trống khoảng 4 GB.
+- iCut mở trong một cửa sổ riêng của trình duyệt này. RAM 8 GB trở lên (16 GB dựng video dài mượt hơn); ổ đĩa còn trống khoảng 5 GB.
 
 ### Cài đặt trên Windows
 
@@ -85,8 +85,10 @@ tối về mặc định). Đang dùng bản Windows 2.8.x thì sau khi lên 2.9
 3. Xong thì bấm **Xuất video** (góc trên bên phải). Video nằm ở thư mục *Videos\iCut* (Mac: *Phim/iCut*) và trang *Video đã xuất*.
 
 **Khoá AI (không bắt buộc):** chỉnh sửa, phụ đề, nghe lời nói, xuất video đều dùng được ngay, không cần khoá. Các việc AI viết và chọn
-— *Ý tưởng & kịch bản*, AI chọn cảnh hay, đặt tiêu đề, trợ lý — dùng khoá Claude của riêng bạn: *Cài đặt* → ô *Khóa AI Claude*, lấy khoá ở
-[console.anthropic.com](https://console.anthropic.com/settings/keys). Tiền dùng AI (nếu có) trả thẳng cho Anthropic, iCut không thu gì.
+— *Ý tưởng & kịch bản*, AI chọn cảnh hay, đặt tiêu đề, trợ lý — dùng khoá AI của riêng bạn: *Cài đặt* → *AI*, chọn **Gemini** (miễn phí — lấy khoá ở
+[aistudio.google.com](https://aistudio.google.com/apikey)), Claude, ChatGPT, OpenRouter (có mô hình miễn phí, cả Meta Muse),
+DeepSeek, Groq hoặc AI chạy ngay trên máy (Ollama, LM Studio), dán khoá rồi bấm **Kiểm tra**. Tiền dùng AI (nếu có) trả thẳng cho
+nhà cung cấp, iCut không thu gì. (Bản Mac 2.9.2 mới dùng được khoá Claude.)
 
 ## iCut làm được gì
 
@@ -96,8 +98,11 @@ tối về mặc định). Đang dùng bản Windows 2.8.x thì sau khi lên 2.9
   chuyển cảnh, bộ lọc, chỉnh màu, cắt khung, xoay, lật, mặt nạ, keyframe — kéo ngay trên khung hình. Mỗi lần kéo là một lần Ctrl+Z
   (Mac: ⌘Z).
 - **Phụ đề tiếng Việt tự động:** karaoke từng từ, nhiều kiểu chữ, kéo đặt chỗ nào cũng được, sửa chữ ngay trên dòng thời gian.
-- **Âm thanh:** nhạc nền tự lặp vừa video và tự nhỏ khi có giọng nói; kéo vạch âm lượng, hiện dần / nhỏ dần ngay trên cảnh; giọng đọc
-  máy tiếng Việt.
+- **Âm thanh:** nhạc nền tự lặp vừa video và tự nhỏ khi có giọng nói; kéo vạch âm lượng, hiện dần / nhỏ dần ngay trên cảnh; sóng
+  nhạc nhảy theo nhạc, nền chuyển động; thả lời bình mp3 vào là có phụ đề theo lời.
+- **Giọng đọc tiếng Việt:** 25 giọng VieNeu Bắc, Trung, Nam đọc ngay trên máy, không cần mạng; nhân bản giọng của bạn từ vài giây ghi
+  âm (bản Windows).
+- **Chữ:** nhiều kiểu chữ, 20 phông có dấu tiếng Việt, tải phông riêng; lưu mẫu chữ ưng ý để dùng lại ở mọi dự án.
 - **AI tự dựng video, Làm vlog hôm nay, Cắt video dài thành clip, Video quảng bá từ ảnh:** các trang làm nhanh — chọn file là iCut làm,
   xong mở vào trình chỉnh sửa để sửa tiếp.
 - **Thiết kế thumbnail, Đăng lên kênh** (YouTube, TikTok, Facebook, Instagram — hẹn giờ đăng).
@@ -115,7 +120,8 @@ tối về mặc định). Đang dùng bản Windows 2.8.x thì sau khi lên 2.9
 - **Đăng lên kênh** cần git. Windows: cài thêm [Git for Windows](https://git-scm.com/download/win) (lần đầu bấm *Cài công cụ đăng
   video*, iCut sẽ nhắc nếu thiếu). Mac: nếu macOS hỏi cài *công cụ dòng lệnh dành cho nhà phát triển* thì bấm **Cài đặt**, cài xong
   bấm lại *Cài công cụ đăng video*.
-- **Nhân bản giọng nói** (*Giọng của tôi*) chưa có trong bộ cài Windows và Mac — dùng giọng đọc máy tiếng Việt hoặc ElevenLabs.
+- **Nhân bản giọng nói** (*Giọng của tôi*): bản Windows 3.0.0 nhân bản ngay trên máy bằng VieNeu (lần đầu tải mô hình khoảng
+  1,2 GB, máy đã dùng iCast thì không phải tải lại). Bản Mac 2.9.2 chưa có — dùng giọng đọc máy tiếng Việt hoặc ElevenLabs.
 - Dữ liệu của bạn (cài đặt, khoá AI, key kích hoạt, dự án lưu trên máy, giọng đọc, nhạc nền, nhật ký) nằm ở:
   - Windows: `%LOCALAPPDATA%\iCut` — menu Start → **Thư mục dữ liệu iCut**. Gỡ cài đặt không xoá thư mục này.
   - Mac: `~/Library/Application Support/iCut` — trong Finder bấm *Đi → Đi tới thư mục…* rồi dán đường dẫn này. Xoá iCut.app không
@@ -136,5 +142,5 @@ iCut thì đó không phải là tác giả.
 Repo này chỉ chứa bộ cài và hướng dẫn, không có mã nguồn. iCut là phần mềm độc lập, không liên kết với CapCut hay ByteDance. Trình
 chỉnh sửa dựa trên [OpenReel](https://github.com/Augani/openreel-video) (giấy phép MIT). iCut có kèm [FFmpeg](https://ffmpeg.org)
 (giấy phép GPL), dùng [faster-whisper](https://github.com/SYSTRAN/faster-whisper) với mô hình Whisper của OpenAI để nghe lời nói và
-[edge-tts](https://github.com/rany2/edge-tts) cho giọng đọc. Danh sách đầy đủ: file `THIRD-PARTY.txt` trong thư mục cài (Mac: bên
+[edge-tts](https://github.com/rany2/edge-tts), [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) (Apache 2.0) cho giọng đọc. Danh sách đầy đủ: file `THIRD-PARTY.txt` trong thư mục cài (Mac: bên
 trong iCut.app → *Contents/Resources/app*).
