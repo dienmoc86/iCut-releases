@@ -14,12 +14,12 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCut cho Windows**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Setup.exe) · iCut-Setup.exe · khoảng 250 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/download/v2.9.2/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 200 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 240 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** **3.0.0** cho Windows (11/12/2026), **2.9.2** cho Mac (07/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
-số ít người dùng (bản Mac vừa ra lần đầu): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
+**Bản hiện có:** **3.0.0** cho Windows và Mac (11/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
+số ít người dùng (bản Mac mới ra): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
 lên rất nhiều.
 
 **Máy cần có:**
@@ -88,7 +88,7 @@ tối về mặc định). Đang dùng bản Windows 2.8.x thì sau khi lên 2.9
 — *Ý tưởng & kịch bản*, AI chọn cảnh hay, đặt tiêu đề, trợ lý — dùng khoá AI của riêng bạn: *Cài đặt* → *AI*, chọn **Gemini** (miễn phí — lấy khoá ở
 [aistudio.google.com](https://aistudio.google.com/apikey)), Claude, ChatGPT, OpenRouter (có mô hình miễn phí, cả Meta Muse),
 DeepSeek, Groq hoặc AI chạy ngay trên máy (Ollama, LM Studio), dán khoá rồi bấm **Kiểm tra**. Tiền dùng AI (nếu có) trả thẳng cho
-nhà cung cấp, iCut không thu gì. (Bản Mac 2.9.2 mới dùng được khoá Claude.)
+nhà cung cấp, iCut không thu gì.
 
 ## iCut làm được gì
 
@@ -101,7 +101,7 @@ nhà cung cấp, iCut không thu gì. (Bản Mac 2.9.2 mới dùng được kho�
 - **Âm thanh:** nhạc nền tự lặp vừa video và tự nhỏ khi có giọng nói; kéo vạch âm lượng, hiện dần / nhỏ dần ngay trên cảnh; sóng
   nhạc nhảy theo nhạc, nền chuyển động; thả lời bình mp3 vào là có phụ đề theo lời.
 - **Giọng đọc tiếng Việt:** 25 giọng VieNeu Bắc, Trung, Nam đọc ngay trên máy, không cần mạng; nhân bản giọng của bạn từ vài giây ghi
-  âm (bản Windows).
+  âm.
 - **Chữ:** nhiều kiểu chữ, 20 phông có dấu tiếng Việt, tải phông riêng; lưu mẫu chữ ưng ý để dùng lại ở mọi dự án.
 - **AI tự dựng video, Làm vlog hôm nay, Cắt video dài thành clip, Video quảng bá từ ảnh:** các trang làm nhanh — chọn file là iCut làm,
   xong mở vào trình chỉnh sửa để sửa tiếp.
@@ -120,8 +120,8 @@ nhà cung cấp, iCut không thu gì. (Bản Mac 2.9.2 mới dùng được kho�
 - **Đăng lên kênh** cần git. Windows: cài thêm [Git for Windows](https://git-scm.com/download/win) (lần đầu bấm *Cài công cụ đăng
   video*, iCut sẽ nhắc nếu thiếu). Mac: nếu macOS hỏi cài *công cụ dòng lệnh dành cho nhà phát triển* thì bấm **Cài đặt**, cài xong
   bấm lại *Cài công cụ đăng video*.
-- **Nhân bản giọng nói** (*Giọng của tôi*): bản Windows 3.0.0 nhân bản ngay trên máy bằng VieNeu (lần đầu tải mô hình khoảng
-  1,2 GB, máy đã dùng iCast thì không phải tải lại). Bản Mac 2.9.2 chưa có — dùng giọng đọc máy tiếng Việt hoặc ElevenLabs.
+- **Nhân bản giọng nói** (*Giọng của tôi*): từ bản 3.0.0 (Windows và Mac) nhân bản ngay trên máy bằng VieNeu (lần đầu tải mô hình khoảng
+  1,2 GB, máy đã dùng iCast thì không phải tải lại).
 - Dữ liệu của bạn (cài đặt, khoá AI, key kích hoạt, dự án lưu trên máy, giọng đọc, nhạc nền, nhật ký) nằm ở:
   - Windows: `%LOCALAPPDATA%\iCut` — menu Start → **Thư mục dữ liệu iCut**. Gỡ cài đặt không xoá thư mục này.
   - Mac: `~/Library/Application Support/iCut` — trong Finder bấm *Đi → Đi tới thư mục…* rồi dán đường dẫn này. Xoá iCut.app không
