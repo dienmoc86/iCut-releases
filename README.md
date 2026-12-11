@@ -14,11 +14,11 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCut cho Windows**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Setup.exe) · iCut-Setup.exe · khoảng 250 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 240 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/download/v3.0.0/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 240 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** **3.0.0** cho Windows và Mac (11/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
+**Bản hiện có:** **3.0.1** cho Windows, **3.0.0** cho Mac (11/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
 số ít người dùng (bản Mac mới ra): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
 lên rất nhiều.
 
