@@ -14,11 +14,11 @@ keyframe, video dọc / ngang / vuông. Xuất MP4 đúng chuẩn TikTok, Reels,
 | Máy của bạn | Tải bộ cài |
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCut cho Windows**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Setup.exe) · iCut-Setup.exe · khoảng 250 MB |
-| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/latest/download/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 250 MB |
+| 🍎 **Mac chip Apple** (M1 trở lên), macOS 14 trở lên | [**⬇️ Tải iCut cho Mac**](https://github.com/dienmoc86/iCut-releases/releases/download/v3.0.1/iCut-Mac.dmg) · iCut-Mac.dmg · khoảng 250 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCut-releases/releases).
 
-**Bản hiện có:** **3.0.1** cho Windows (11/12/2026) và Mac (13/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
+**Bản hiện có:** **3.1.0** cho Windows (31/12/2026), **3.0.1** cho Mac (13/12/2026) — bản ổn định. iCut đã chạy ổn trên máy tác giả nhưng mới đến tay
 số ít người dùng (bản Mac mới ra): gặp chỗ nào chưa đúng, nhắn tác giả (cuối trang) kèm ảnh chụp màn hình là giúp iCut tốt
 lên rất nhiều.
 
@@ -97,7 +97,8 @@ nhà cung cấp, iCut không thu gì.
 - **Chỉnh sửa như CapCut:** rãnh chính tự dồn cảnh, thả vào đâu chèn vào đó; cắt, tách, nhân bản, tốc độ, tua ngược, đóng băng khung,
   chuyển cảnh, bộ lọc, chỉnh màu, cắt khung, xoay, lật, mặt nạ, keyframe — kéo ngay trên khung hình. Mỗi lần kéo là một lần Ctrl+Z
   (Mac: ⌘Z).
-- **Phụ đề tiếng Việt tự động:** karaoke từng từ, nhiều kiểu chữ, kéo đặt chỗ nào cũng được, sửa chữ ngay trên dòng thời gian.
+- **Phụ đề tiếng Việt tự động:** mỗi câu một đoạn như CapCut, chữ đổi màu theo từng từ đang đọc (karaoke), nhiều kiểu chữ, kéo đặt
+  chỗ nào cũng được, sửa chữ ngay trên dòng thời gian.
 - **Âm thanh:** nhạc nền tự lặp vừa video và tự nhỏ khi có giọng nói; kéo vạch âm lượng, hiện dần / nhỏ dần ngay trên cảnh; sóng
   nhạc nhảy theo nhạc, nền chuyển động; thả lời bình mp3 vào là có phụ đề theo lời.
 - **Giọng đọc tiếng Việt:** 25 giọng VieNeu Bắc, Trung, Nam đọc ngay trên máy, không cần mạng; nhân bản giọng của bạn từ vài giây ghi
@@ -105,6 +106,10 @@ nhà cung cấp, iCut không thu gì.
 - **Chữ:** nhiều kiểu chữ, 20 phông có dấu tiếng Việt, tải phông riêng; lưu mẫu chữ ưng ý để dùng lại ở mọi dự án.
 - **AI tự dựng video, Làm vlog hôm nay, Cắt video dài thành clip, Video quảng bá từ ảnh:** các trang làm nhanh — chọn file là iCut làm,
   xong mở vào trình chỉnh sửa để sửa tiếp.
+- **Ảnh bìa từ câu nói nổi bật** (từ bản 3.1.0): bấm *Ảnh bìa*, iCut chọn câu hay nhất in lên đúng khung hình lúc nói câu đó; gắn vào
+  đầu video để TikTok / Facebook lấy làm ảnh bìa.
+- **Mẫu video** (từ bản 3.1.0): lưu một video đã dựng làm mẫu, lần sau thả một hay nhiều video vào — mỗi video ra một dự án đã có
+  phụ đề, chữ, sticker, nhạc nền, màu đúng kiểu đó.
 - **Thiết kế thumbnail, Đăng lên kênh** (YouTube, TikTok, Facebook, Instagram — hẹn giờ đăng).
 - **Dự án tự lưu:** mỗi thay đổi tự lưu; iCut sao thêm một bản vào thư mục dữ liệu trên máy, trình duyệt có dọn dữ liệu thì dự án vẫn
   mở lại được ở *Dự án đã làm*. Lưu dự án ra tệp (kèm video, ảnh, nhạc) để chuyển sang máy khác.
